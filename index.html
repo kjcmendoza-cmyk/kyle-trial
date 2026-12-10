@@ -1,0 +1,1145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CS Septic &amp; Services | Septic Repair and New Septic Systems in South Carolina</title>
+  <meta name="description" content="CS Septic &amp; Services repairs septic systems and installs new ones for homes and businesses across South Carolina. Call (555) 010-0123 or request a free estimate.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="icon" href="./assets/logo-dark.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://images.unsplash.com">
+
+  <script>document.documentElement.classList.add('js');</script>
+
+  <style>
+    /* ------------------------------------------------------------------
+       Tokens
+    ------------------------------------------------------------------ */
+    :root {
+      --white: #FFFFFF;
+      --band: #F8FAFC;
+      --ink: #0F172A;
+      --ink-2: #334155;
+      --muted: #475569;
+      --line: #E2E8F0;
+      --line-2: #CBD5E1;
+      --green: #15803D;
+      --green-hover: #166534;
+      --green-tint: #ECFDF3;
+      --green-bright: #4ADE80;
+      --amber: #F59E0B;
+      --danger: #B91C1C;
+
+      --font-head: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+
+      --header-h: 68px;
+      --gutter: 20px;
+      --max: 1200px;
+    }
+    @media (min-width: 768px) { :root { --header-h: 76px; --gutter: 32px; } }
+
+    /* ------------------------------------------------------------------
+       Base
+    ------------------------------------------------------------------ */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font: 400 1.0625rem/1.6 var(--font-body);
+      color: var(--ink-2);
+      background: var(--white);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+    img, svg { display: block; max-width: 100%; }
+    p { margin: 0; }
+    a { color: inherit; }
+    h1, h2, h3 {
+      font-family: var(--font-head);
+      color: var(--ink);
+      margin: 0;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      text-wrap: balance;
+    }
+    h2 { font-size: clamp(1.75rem, 1.25rem + 2vw, 2.75rem); font-weight: 800; }
+    h3 { font-size: 1.25rem; font-weight: 700; letter-spacing: -0.01em; line-height: 1.25; }
+    ul, ol { margin: 0; padding: 0; list-style: none; }
+    [id] { scroll-margin-top: calc(var(--header-h) + 12px); }
+
+    :focus-visible { outline: 3px solid var(--green); outline-offset: 3px; border-radius: 4px; }
+    .utility :focus-visible,
+    .cta-band :focus-visible,
+    .site-footer :focus-visible { outline-color: #FFFFFF; }
+
+    .skip-link {
+      position: absolute; left: 12px; top: -64px; z-index: 100;
+      background: var(--ink); color: #fff; padding: 12px 18px; border-radius: 8px;
+      font-weight: 600; text-decoration: none;
+    }
+    .skip-link:focus { top: 12px; }
+
+    .container { width: 100%; max-width: var(--max); margin-inline: auto; padding-inline: var(--gutter); }
+    .section { padding-block: clamp(56px, 8vw, 104px); }
+    .section--band { background: var(--band); }
+    .sec-head { max-width: 680px; margin-bottom: clamp(32px, 5vw, 56px); }
+    .sec-head p { margin-top: 14px; font-size: 1.125rem; color: var(--muted); }
+
+    .icon { width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+
+    /* ------------------------------------------------------------------
+       Buttons
+    ------------------------------------------------------------------ */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      min-height: 48px; padding: 0 22px;
+      font: 700 1rem/1 var(--font-head); letter-spacing: -0.005em;
+      text-decoration: none; text-align: center;
+      border: 2px solid transparent; border-radius: 10px;
+      cursor: pointer;
+      transition: background-color .15s, color .15s, border-color .15s;
+    }
+    .btn .icon { width: 20px; height: 20px; }
+    .btn--primary { background: var(--green); color: #fff; }
+    .btn--primary:hover { background: var(--green-hover); }
+    .btn--outline { background: var(--white); color: var(--ink); border-color: var(--ink); }
+    .btn--outline:hover { background: var(--ink); color: #fff; }
+    .btn--white { background: #fff; color: var(--green-hover); }
+    .btn--white:hover { background: var(--green-tint); }
+    .btn--ghost-white { background: transparent; color: #fff; border-color: rgba(255,255,255,.7); }
+    .btn--ghost-white:hover { background: #fff; color: var(--green-hover); border-color: #fff; }
+    .btn--lg { min-height: 58px; padding: 0 28px; font-size: 1.0625rem; }
+    .btn--block { width: 100%; }
+
+    /* ------------------------------------------------------------------
+       Utility strip + header
+    ------------------------------------------------------------------ */
+    .utility { background: var(--ink); color: #E2E8F0; font-size: .875rem; }
+    .utility .container { display: flex; align-items: center; justify-content: center; min-height: 40px; gap: 16px; }
+    .utility-note { display: none; }
+    .utility a { color: #fff; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+    .utility a:hover { text-decoration: underline; }
+    .utility .icon { width: 16px; height: 16px; }
+    @media (min-width: 768px) {
+      .utility .container { justify-content: space-between; }
+      .utility-note { display: block; }
+    }
+
+    .site-header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(255,255,255,.96);
+      -webkit-backdrop-filter: saturate(1.4) blur(8px); backdrop-filter: saturate(1.4) blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: var(--header-h); }
+    .brand { display: block; flex: none; line-height: 0; }
+    .brand img { height: 52px; width: auto; }
+    @media (min-width: 768px) { .brand img { height: 58px; } }
+
+    .main-nav { display: none; }
+    .main-nav ul { display: flex; gap: 26px; }
+    .main-nav a { font: 600 .9375rem/1 var(--font-head); color: var(--ink); text-decoration: none; padding: 10px 2px; border-bottom: 2px solid transparent; }
+    .main-nav a:hover { border-bottom-color: var(--green); }
+
+    .header-actions { display: flex; align-items: center; gap: 14px; }
+    .header-phone, .header-cta { display: none; }
+    .header-phone {
+      align-items: center; gap: 8px;
+      font: 800 1.0625rem/1 var(--font-head); letter-spacing: -0.01em; color: var(--ink); text-decoration: none; white-space: nowrap;
+    }
+    .header-phone .icon { color: var(--green); width: 20px; height: 20px; }
+    .header-phone:hover { color: var(--green-hover); }
+    .header-cta { min-height: 46px; padding: 0 18px; white-space: nowrap; }
+
+    .menu-btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 46px; height: 46px; padding: 0;
+      background: var(--white); color: var(--ink);
+      border: 2px solid var(--line-2); border-radius: 10px; cursor: pointer;
+    }
+    .menu-btn .icon-close { display: none; }
+    .menu-btn[aria-expanded="true"] .icon-open { display: none; }
+    .menu-btn[aria-expanded="true"] .icon-close { display: block; }
+
+    .mobile-menu {
+      position: absolute; left: 0; right: 0; top: 100%;
+      background: var(--white); border-bottom: 1px solid var(--line);
+      box-shadow: 0 18px 30px -18px rgba(15,23,42,.35);
+      max-height: calc(100vh - var(--header-h)); overflow-y: auto;
+    }
+    .mobile-menu[hidden] { display: none; }
+    .mobile-menu ul { padding-block: 8px; }
+    .mobile-menu li + li { border-top: 1px solid var(--line); }
+    .mobile-menu a.nav-link { display: block; padding: 16px 0; font: 700 1.125rem/1.2 var(--font-head); color: var(--ink); text-decoration: none; }
+    .mobile-menu .menu-actions { display: grid; gap: 10px; padding-block: 12px 24px; }
+
+    @media (min-width: 768px) {
+      .header-phone, .header-cta { display: inline-flex; }
+    }
+    @media (min-width: 1120px) {
+      .main-nav { display: block; }
+      .menu-btn, .mobile-menu { display: none !important; }
+      .header-row { gap: 28px; }
+    }
+
+    /* ------------------------------------------------------------------
+       Hero
+    ------------------------------------------------------------------ */
+    .hero { padding-block: 32px clamp(48px, 7vw, 88px); }
+    .hero-grid { display: grid; gap: 36px; }
+    .g-badge {
+      display: inline-flex; align-items: center; gap: 10px; flex-wrap: wrap;
+      padding: 8px 16px 8px 12px; margin-bottom: 22px;
+      background: var(--white); border: 1px solid var(--line-2); border-radius: 999px;
+      font: 600 .9375rem/1.2 var(--font-body); color: var(--ink); text-decoration: none;
+    }
+    .g-badge:hover { border-color: var(--ink); }
+    .g-badge .g-logo { width: 22px; height: 22px; }
+    .stars { display: inline-flex; gap: 2px; color: var(--amber); }
+    .stars svg { width: 18px; height: 18px; fill: currentColor; stroke: none; }
+
+    .hero h1 {
+      font-size: clamp(2.25rem, 1.4rem + 3.4vw, 3.625rem);
+      font-weight: 800; line-height: 1.04; letter-spacing: -0.03em;
+    }
+    .hero .lede { margin-top: 20px; font-size: clamp(1.0625rem, 1rem + .35vw, 1.25rem); line-height: 1.55; color: var(--ink-2); max-width: 36em; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .cta-row .btn { flex: 1 1 100%; }
+    @media (min-width: 560px) { .cta-row .btn { flex: 0 0 auto; } }
+
+    .trust { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 26px; }
+    .trust li { display: inline-flex; align-items: center; gap: 8px; font: 600 .9375rem/1.3 var(--font-body); color: var(--ink); }
+    .trust .tick { width: 22px; height: 22px; border-radius: 50%; background: var(--green); color: #fff; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+    .trust .tick .icon { width: 14px; height: 14px; stroke-width: 3; }
+
+    .photo {
+      position: relative; overflow: hidden; background: #E2E8F0; margin: 0;
+    }
+    .photo > svg.photo-art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .photo > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .hero-photo { aspect-ratio: 4 / 3; border-radius: 24px; }
+
+    @media (min-width: 1024px) {
+      .hero { padding-block: 56px 96px; }
+      .hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 64px; align-items: stretch; }
+      .hero-photo { aspect-ratio: auto; min-height: 540px; border-radius: 28px; }
+      .hero-copy { align-self: center; }
+    }
+
+    /* ------------------------------------------------------------------
+       Services
+    ------------------------------------------------------------------ */
+    .svc-grid { display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr); }
+    @media (min-width: 700px) { .svc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (min-width: 1024px) { .svc-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; } }
+    .svc {
+      display: flex; flex-direction: column;
+      padding: 28px; background: var(--white);
+      border: 1px solid var(--line-2); border-radius: 16px;
+    }
+    .svc-icon {
+      width: 52px; height: 52px; border-radius: 12px;
+      display: inline-flex; align-items: center; justify-content: center;
+      background: var(--green-tint); color: var(--green); margin-bottom: 20px;
+    }
+    .svc-icon .icon { width: 28px; height: 28px; }
+    .svc h3 { margin-bottom: 10px; }
+    .svc p { color: var(--ink-2); font-size: 1rem; }
+    .svc-link {
+      margin-top: auto; padding-top: 20px;
+      font: 700 .9375rem/1.2 var(--font-head); color: var(--green); text-decoration: none;
+    }
+    .svc-link span { display: inline-block; padding-block: 4px; border-bottom: 2px solid transparent; }
+    .svc-link:hover span { border-bottom-color: currentColor; color: var(--green-hover); }
+
+    /* ------------------------------------------------------------------
+       How it works (a pipe run that joins the steps)
+    ------------------------------------------------------------------ */
+    .steps { display: grid; gap: 36px; }
+    .step { position: relative; display: grid; grid-template-columns: 56px minmax(0, 1fr); column-gap: 20px; }
+    .step-node {
+      position: relative; z-index: 1;
+      width: 56px; height: 56px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      background: var(--green); color: #fff;
+      font: 800 1.375rem/1 var(--font-head);
+      box-shadow: 0 0 0 6px var(--white);
+    }
+    .step:not(:last-child)::after {
+      content: ""; position: absolute; left: 24px; top: 56px; bottom: -36px; width: 8px;
+      background: var(--line-2); border-radius: 4px;
+    }
+    .step h3 { font-size: 1.25rem; margin-bottom: 8px; padding-top: 4px; }
+    .step p { color: var(--ink-2); font-size: 1rem; }
+    @media (min-width: 900px) {
+      .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; }
+      .step { display: block; }
+      .step:not(:last-child)::after {
+        left: 56px; right: -48px; top: 24px; bottom: auto; width: auto; height: 8px;
+      }
+      .step h3 { margin-top: 26px; padding-top: 0; }
+    }
+
+    /* ------------------------------------------------------------------
+       Mid-page CTA band
+    ------------------------------------------------------------------ */
+    .cta-band { background: var(--green); color: #fff; padding-block: clamp(44px, 6vw, 72px); }
+    .cta-band-inner { display: grid; gap: 28px; align-items: center; }
+    .cta-band h2 { color: #fff; font-size: clamp(1.75rem, 1.3rem + 1.8vw, 2.5rem); max-width: 18em; }
+    .cta-band p { margin-top: 12px; color: #DCFCE7; font-size: 1.125rem; max-width: 34em; }
+    .cta-band .cta-row { margin-top: 0; }
+    @media (min-width: 1024px) {
+      .cta-band-inner { grid-template-columns: minmax(0, 1fr) auto; gap: 48px; }
+    }
+
+    /* ------------------------------------------------------------------
+       Why trust us
+    ------------------------------------------------------------------ */
+    .why-grid { display: grid; gap: 40px; }
+    .why-photo { aspect-ratio: 4 / 3; border-radius: 24px; }
+    .why-list { display: grid; gap: 28px 36px; margin-top: 36px; }
+    .why-item { border-top: 1px solid var(--line-2); padding-top: 18px; }
+    .why-item .icon { color: var(--green); width: 28px; height: 28px; margin-bottom: 12px; }
+    .why-item h3 { margin-bottom: 6px; }
+    .why-item p { font-size: 1rem; color: var(--ink-2); }
+    @media (min-width: 640px) { .why-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (min-width: 1024px) {
+      .why-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 72px; align-items: center; }
+      .why-photo { order: -1; aspect-ratio: 4 / 5; border-radius: 28px; }
+    }
+
+    /* ------------------------------------------------------------------
+       Reviews
+    ------------------------------------------------------------------ */
+    .reviews-top { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: clamp(32px, 5vw, 48px); }
+    .reviews-top .sec-head { margin-bottom: 0; }
+    .rating-sum { display: flex; align-items: center; gap: 14px; }
+    .rating-sum .g-logo { width: 34px; height: 34px; }
+    .rating-sum strong { display: block; font: 800 1.5rem/1 var(--font-head); color: var(--ink); letter-spacing: -0.02em; }
+    .rating-sum small { display: block; margin-top: 4px; font-size: .875rem; color: var(--muted); }
+    .rating-sum a { color: var(--green); font-weight: 600; text-underline-offset: 3px; }
+
+    .review-grid { display: grid; gap: 20px; grid-template-columns: minmax(0, 1fr); }
+    @media (min-width: 900px) { .review-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; } }
+    .review {
+      display: flex; flex-direction: column; gap: 16px;
+      padding: 28px; background: var(--band);
+      border: 1px solid var(--line); border-radius: 16px;
+    }
+    .review blockquote { margin: 0; font-size: 1.0625rem; line-height: 1.6; color: var(--ink); }
+    .review footer { margin-top: auto; display: flex; align-items: center; gap: 12px; }
+    .avatar {
+      width: 42px; height: 42px; border-radius: 50%; flex: none;
+      display: inline-flex; align-items: center; justify-content: center;
+      background: var(--ink); color: #fff; font: 700 1rem/1 var(--font-head);
+    }
+    .review cite { display: block; font: 700 .9375rem/1.2 var(--font-head); font-style: normal; color: var(--ink); }
+    .review .where { display: block; font-size: .875rem; color: var(--muted); margin-top: 2px; }
+    .review .g-logo { width: 20px; height: 20px; margin-left: auto; }
+
+    /* ------------------------------------------------------------------
+       FAQ
+    ------------------------------------------------------------------ */
+    .faq-grid { display: grid; gap: 32px; }
+    @media (min-width: 1024px) { .faq-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 72px; } }
+    .faq-aside .sec-head { margin-bottom: 24px; }
+    .faq-aside .aside-call { font-size: 1rem; color: var(--ink-2); }
+    .faq-aside .aside-call a { display: inline-block; margin-top: 4px; font: 800 1.5rem/1.2 var(--font-head); color: var(--green); text-decoration: none; letter-spacing: -0.01em; }
+    .faq-aside .aside-call a:hover { color: var(--green-hover); text-decoration: underline; }
+
+    .faq-list { border-top: 1px solid var(--line-2); }
+    .faq-item { border-bottom: 1px solid var(--line-2); }
+    .faq-q { margin: 0; font-size: inherit; letter-spacing: 0; }
+    .faq-trigger {
+      display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 20px;
+      padding: 22px 0; background: none; border: 0; cursor: pointer; text-align: left;
+      font: 700 1.125rem/1.35 var(--font-head); color: var(--ink); letter-spacing: -0.01em;
+    }
+    .faq-trigger:hover { color: var(--green-hover); }
+    .faq-mark { position: relative; flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--green-tint); color: var(--green); }
+    .faq-mark::before, .faq-mark::after {
+      content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 2px; margin: -1px 0 0 -6px;
+      background: currentColor; border-radius: 1px; transition: transform .2s;
+    }
+    .faq-mark::after { transform: rotate(90deg); }
+    .faq-trigger[aria-expanded="true"] .faq-mark::after { transform: rotate(0deg); }
+
+    .faq-panel { display: grid; grid-template-rows: 1fr; }
+    .faq-panel > div { overflow: hidden; }
+    .faq-panel p { padding: 0 48px 24px 0; color: var(--ink-2); max-width: 40em; }
+    .js .faq-panel { grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows .25s ease, visibility 0s linear .25s; }
+    .js .faq-item.is-open .faq-panel { grid-template-rows: 1fr; visibility: visible; transition: grid-template-rows .25s ease; }
+
+    /* ------------------------------------------------------------------
+       Estimate
+    ------------------------------------------------------------------ */
+    .estimate-grid { display: grid; gap: 40px; }
+    @media (min-width: 1024px) { .estimate-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 72px; align-items: start; } }
+    .estimate-copy p.lead { margin-top: 16px; font-size: 1.125rem; color: var(--ink-2); max-width: 30em; }
+    .estimate-call { margin-top: 28px; padding: 22px 24px; border-left: 6px solid var(--green); background: var(--green-tint); border-radius: 0 12px 12px 0; }
+    .estimate-call span { display: block; font-size: 1rem; color: var(--ink-2); }
+    .estimate-call a { display: inline-flex; align-items: center; gap: 10px; margin-top: 6px; font: 800 clamp(1.625rem, 1.2rem + 1.6vw, 2.25rem)/1.1 var(--font-head); color: var(--green-hover); text-decoration: none; letter-spacing: -0.02em; }
+    .estimate-call a:hover { text-decoration: underline; }
+    .estimate-call .icon { width: 28px; height: 28px; }
+    .estimate-points { margin-top: 28px; display: grid; gap: 12px; }
+    .estimate-points li { display: flex; align-items: center; gap: 12px; font-weight: 500; color: var(--ink); }
+    .estimate-points .tick { width: 22px; height: 22px; border-radius: 50%; background: var(--green); color: #fff; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+    .estimate-points .tick .icon { width: 14px; height: 14px; stroke-width: 3; }
+
+    .form-panel { position: relative; padding: clamp(22px, 4vw, 36px); background: var(--band); border: 1px solid var(--line-2); border-radius: 20px; }
+    .form-grid { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); }
+    @media (min-width: 640px) { .form-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .form-grid .full { grid-column: 1 / -1; } }
+    .field { display: grid; gap: 6px; min-width: 0; align-content: start; }
+    .field label { font: 600 .9375rem/1.3 var(--font-head); color: var(--ink); }
+    .field .opt { font-family: var(--font-body); font-weight: 400; color: var(--muted); }
+    .field input, .field select, .field textarea {
+      width: 100%; min-height: 52px; padding: 12px 14px;
+      font: 400 1rem/1.4 var(--font-body); color: var(--ink);
+      background: var(--white); border: 1.5px solid var(--line-2); border-radius: 10px;
+      appearance: none; -webkit-appearance: none;
+    }
+    .field textarea { min-height: 120px; resize: vertical; }
+    .field select {
+      padding-right: 42px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%230F172A' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat; background-position: right 14px center;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: 3px solid rgba(21,128,61,.35); outline-offset: 0; border-color: var(--green); }
+    .field [aria-invalid="true"] { border-color: var(--danger); }
+    .field-error { min-height: 0; font-size: .875rem; font-weight: 500; color: var(--danger); }
+    .field-error:empty { display: none; }
+    .form-actions { margin-top: 22px; display: grid; gap: 12px; }
+    .form-note { font-size: .875rem; color: var(--muted); }
+    .form-note a { color: var(--green); font-weight: 600; white-space: nowrap; }
+
+    .form-success { text-align: left; }
+    .form-success[hidden] { display: none; }
+    .form-success:focus { outline: none; }
+    .success-mark { width: 56px; height: 56px; border-radius: 50%; background: var(--green); color: #fff; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
+    .success-mark .icon { width: 30px; height: 30px; stroke-width: 3; }
+    .form-success h3 { font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); margin-bottom: 12px; }
+    .form-success p { color: var(--ink-2); }
+    .form-success .summary { margin: 20px 0; padding: 16px 18px; background: var(--white); border: 1px solid var(--line-2); border-radius: 12px; display: grid; gap: 4px; font-size: .9375rem; }
+    .form-success .summary dt { font-weight: 600; color: var(--ink); }
+    .form-success .summary dd { margin: 0 0 8px; color: var(--ink-2); overflow-wrap: anywhere; }
+    .form-success .summary dd:last-child { margin-bottom: 0; }
+    .form-success .btn { margin-top: 18px; }
+    .form-success .call-line a { color: var(--green-hover); font-weight: 700; white-space: nowrap; }
+
+    /* ------------------------------------------------------------------
+       Footer
+    ------------------------------------------------------------------ */
+    .site-footer { background: var(--ink); color: #CBD5E1; padding-top: clamp(48px, 7vw, 80px); font-size: .9375rem; }
+    .footer-grid { display: grid; gap: 40px; }
+    @media (min-width: 640px) { .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (min-width: 1024px) { .footer-grid { grid-template-columns: 1.5fr 1fr 1fr 1.3fr; gap: 48px; } }
+    .footer-brand img { height: 110px; width: auto; }
+    .footer-brand p { margin-top: 18px; max-width: 24em; color: #CBD5E1; }
+    .site-footer h3 { color: #fff; font-size: 1rem; margin-bottom: 14px; letter-spacing: 0; }
+    .site-footer ul { display: grid; gap: 4px; }
+    .site-footer ul a { display: inline-block; padding: 5px 0; color: #CBD5E1; text-decoration: none; }
+    .site-footer ul a:hover { color: #fff; text-decoration: underline; }
+    .footer-phone { display: inline-flex; align-items: center; gap: 10px; font: 800 1.5rem/1.1 var(--font-head); color: #fff; text-decoration: none; letter-spacing: -0.02em; }
+    .footer-phone .icon { color: var(--green-bright); }
+    .footer-phone:hover { text-decoration: underline; }
+    .footer-contact p { margin-top: 12px; }
+    .footer-contact .btn { margin-top: 18px; }
+    .footer-bottom { margin-top: clamp(40px, 6vw, 64px); padding-block: 22px; border-top: 1px solid rgba(255,255,255,.14); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; font-size: .875rem; color: #94A3B8; }
+    .footer-bottom a { color: #CBD5E1; }
+    @media (max-width: 767px) { .site-footer { padding-bottom: 84px; } }
+
+    /* ------------------------------------------------------------------
+       Mobile action bar (appears after the hero buttons scroll away)
+    ------------------------------------------------------------------ */
+    .mobile-bar {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      background: rgba(255,255,255,.98); border-top: 1px solid var(--line-2);
+      visibility: hidden; transform: translateY(100%);
+      transition: transform .25s ease, visibility 0s linear .25s;
+    }
+    .mobile-bar.is-visible { visibility: visible; transform: none; transition: transform .25s ease; }
+    html:not(.js) .mobile-bar { visibility: visible; transform: none; }
+    .mobile-bar .btn { min-height: 48px; padding: 0 12px; font-size: .9375rem; }
+    @media (min-width: 768px) { .mobile-bar { display: none; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.4l2.9 6.2 6.7.8-4.9 4.7 1.3 6.7L12 17.6l-6 3.2 1.3-6.7L2.4 9.4l6.7-.8z"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+
+      <!-- service icons -->
+      <symbol id="i-repair" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></symbol>
+      <symbol id="i-newsystem" viewBox="0 0 24 24"><path d="M2 10h20"/><rect x="3" y="12" width="18" height="8" rx="4"/><path d="M8 12V6.5h3V12M16.5 12V8"/><path d="M12 14.5v3M10.5 16h3"/></symbol>
+      <symbol id="i-field" viewBox="0 0 24 24"><path d="M2 7h20"/><path d="M5 11v3M9 11v3M13 11v3M17 11v3M21 11v3"/><path d="M3 18h4M10 18h4M17 18h4"/><path d="M5 21h2M12 21h2M19 21h2"/></symbol>
+      <symbol id="i-aerobic" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13"/><circle cx="10" cy="13" r="1.2"/><circle cx="14.5" cy="16" r="1.5"/><circle cx="14" cy="11" r=".8"/></symbol>
+      <symbol id="i-pump" viewBox="0 0 24 24"><circle cx="12" cy="14" r="6.5"/><path d="M12 7.5V2.5M12 2.5 9.5 5M12 2.5 14.5 5"/><path d="M9 14h6M12 11v6"/></symbol>
+      <symbol id="i-lid" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5.5"/><path d="M9.5 12h5"/></symbol>
+
+      <!-- trust icons -->
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6z"/><path d="m8.8 12 2.4 2.4 4.2-4.4"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.5s-7.5-6.3-7.5-12a7.5 7.5 0 0 1 15 0c0 5.7-7.5 12-7.5 12z"/><circle cx="12" cy="9.5" r="2.6"/></symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2.5 4.5 13.5H11l-1 8 8.5-11H12z"/></symbol>
+      <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12.5V4h8.5L21 13.5 13.5 21z"/><circle cx="7.6" cy="8.6" r="1.4"/></symbol>
+
+      <!-- Google "G" -->
+      <symbol id="g-logo" viewBox="0 0 48 48">
+        <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+        <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+        <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+        <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+      </symbol>
+
+      <!-- Photo fallback: septic system cross-section, shown only if a photo can't load -->
+      <symbol id="art-fallback" viewBox="0 0 800 600">
+        <rect width="800" height="600" fill="#E2E8F0"/>
+        <rect y="250" width="800" height="350" fill="#8B6B4E"/>
+        <rect y="362" width="800" height="238" fill="#7A5C42"/>
+        <rect y="250" width="800" height="22" fill="#15803D"/>
+        <!-- house -->
+        <path d="M40 250V170l90-60 90 60v80z" fill="#F8FAFC" stroke="#0F172A" stroke-width="6" stroke-linejoin="round"/>
+        <rect x="100" y="190" width="60" height="60" fill="#CBD5E1" stroke="#0F172A" stroke-width="5"/>
+        <!-- pipe house to tank -->
+        <path d="M150 300h110" stroke="#0F172A" stroke-width="16" stroke-linecap="round"/>
+        <path d="M150 300h110" stroke="#94A3B8" stroke-width="8" stroke-linecap="round"/>
+        <!-- tank + risers -->
+        <rect x="250" y="330" width="250" height="120" rx="44" fill="#CBD5E1" stroke="#0F172A" stroke-width="6"/>
+        <rect x="290" y="268" width="44" height="64" fill="#94A3B8" stroke="#0F172A" stroke-width="5"/>
+        <rect x="282" y="256" width="60" height="16" rx="4" fill="#0F172A"/>
+        <rect x="420" y="268" width="44" height="64" fill="#94A3B8" stroke="#0F172A" stroke-width="5"/>
+        <rect x="412" y="256" width="60" height="16" rx="4" fill="#0F172A"/>
+        <path d="M262 400h226" stroke="#64748B" stroke-width="4" stroke-dasharray="10 10"/>
+        <!-- drain field -->
+        <path d="M500 390h60" stroke="#0F172A" stroke-width="16" stroke-linecap="round"/>
+        <path d="M500 390h60" stroke="#94A3B8" stroke-width="8" stroke-linecap="round"/>
+        <path d="M560 390V330M560 390V450M560 330h210M560 390h210M560 450h210" stroke="#0F172A" stroke-width="14" fill="none" stroke-linecap="round"/>
+        <path d="M560 330h210M560 390h210M560 450h210" stroke="#CBD5E1" stroke-width="6" stroke-dasharray="2 14" stroke-linecap="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Top utility strip -->
+  <div class="utility">
+    <div class="container">
+      <span class="utility-note">Residential &amp; commercial septic service across South Carolina</span>
+      <a href="tel:+15550100123"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call (555) 010-0123</a>
+    </div>
+  </div>
+
+  <!-- Sticky header -->
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="#top" aria-label="CS Septic &amp; Services, back to top">
+        <img src="./assets/logo-dark.png" alt="CS Septic &amp; Services" width="95" height="58">
+      </a>
+
+      <nav class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+15550100123"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>(555) 010-0123</a>
+        <a class="btn btn--primary header-cta" href="#estimate">Get a Free Estimate</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
+          <svg class="icon icon-open" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon icon-close" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="container">
+        <ul>
+          <li><a class="nav-link" href="#services">Services</a></li>
+          <li><a class="nav-link" href="#how-it-works">How It Works</a></li>
+          <li><a class="nav-link" href="#why-us">Why Us</a></li>
+          <li><a class="nav-link" href="#reviews">Reviews</a></li>
+          <li><a class="nav-link" href="#faq">FAQ</a></li>
+        </ul>
+        <div class="menu-actions">
+          <a class="btn btn--primary" href="tel:+15550100123"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call (555) 010-0123</a>
+          <a class="btn btn--outline" href="#estimate">Get a Free Estimate</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <a class="g-badge" href="#reviews" aria-label="Rated 5.0 from more than 120 Google reviews">
+            <svg class="g-logo" aria-hidden="true"><use href="#g-logo"/></svg>
+            <span class="stars" aria-hidden="true">
+              <svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg>
+            </span>
+            <span>5.0 · 120+ Google reviews</span>
+          </a>
+
+          <h1 id="hero-title">Septic repair and new septic systems across South Carolina</h1>
+          <p class="lede">Septic repair, new septic system installation, and drain field work for residential and commercial properties across South Carolina. Call now, or get a free estimate with an upfront price.</p>
+
+          <div class="cta-row" id="hero-cta">
+            <a class="btn btn--primary btn--lg" href="tel:+15550100123"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call (555) 010-0123</a>
+            <a class="btn btn--outline btn--lg" href="#estimate">Get a Free Estimate</a>
+          </div>
+
+          <ul class="trust" aria-label="Why customers choose us">
+            <li><span class="tick"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Licensed &amp; Insured</li>
+            <li><span class="tick"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Locally Owned in South Carolina</li>
+            <li><span class="tick"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Fast Response</li>
+          </ul>
+        </div>
+
+        <figure class="photo hero-photo">
+          <svg class="photo-art" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#art-fallback"/></svg>
+          <img data-photo
+               src="https://images.unsplash.com/photo-1768085091650-e8e89ef57b76?auto=format&amp;fit=crop&amp;w=1400&amp;q=75"
+               srcset="https://images.unsplash.com/photo-1768085091650-e8e89ef57b76?auto=format&amp;fit=crop&amp;w=700&amp;q=75 700w,
+                       https://images.unsplash.com/photo-1768085091650-e8e89ef57b76?auto=format&amp;fit=crop&amp;w=1100&amp;q=75 1100w,
+                       https://images.unsplash.com/photo-1768085091650-e8e89ef57b76?auto=format&amp;fit=crop&amp;w=1600&amp;q=75 1600w"
+               sizes="(min-width: 1024px) 560px, 100vw"
+               alt="Yellow excavator digging into a yard under a clear blue sky"
+               width="1400" height="1050" fetchpriority="high" decoding="async"
+               onerror="this.style.display='none'">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section--band" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="sec-head">
+          <h2 id="services-title">Septic services for every part of your system</h2>
+          <p>From a slow drain to a full replacement, one local crew handles the tank, the drain field, and everything in between.</p>
+        </div>
+
+        <div class="svc-grid">
+          <article class="svc">
+            <span class="svc-icon"><svg class="icon" aria-hidden="true"><use href="#i-repair"/></svg></span>
+            <h3>Septic Repair</h3>
+            <p>We find the real cause of backups, slow drains, and wet spots in your yard, then fix it instead of guessing. You get the problem and the price explained before any digging starts.</p>
+            <a class="svc-link" href="#estimate" data-service="Septic Repair" aria-label="Request a quote for Septic Repair"><span>Request Quote →</span></a>
+          </article>
+
+          <article class="svc">
+            <span class="svc-icon"><svg class="icon" aria-hidden="true"><use href="#i-newsystem"/></svg></span>
+            <h3>New Septic Systems</h3>
+            <p>We design and install complete septic systems for new homes, replacements, and commercial lots. Each system is sized to your property and soil so it works for years.</p>
+            <a class="svc-link" href="#estimate" data-service="New Septic Systems" aria-label="Request a quote for New Septic Systems"><span>Request Quote →</span></a>
+          </article>
+
+          <article class="svc">
+            <span class="svc-icon"><svg class="icon" aria-hidden="true"><use href="#i-field"/></svg></span>
+            <h3>Drain Fields</h3>
+            <p>Soggy ground, sewage smells, or slow drains can mean your drain field is failing. We repair, rebuild, or replace it so wastewater drains the way it should.</p>
+            <a class="svc-link" href="#estimate" data-service="Drain Fields" aria-label="Request a quote for Drain Fields"><span>Request Quote →</span></a>
+          </article>
+
+          <article class="svc">
+            <span class="svc-icon"><svg class="icon" aria-hidden="true"><use href="#i-aerobic"/></svg></span>
+            <h3>Aerobic Systems</h3>
+            <p>Aerobic systems add oxygen to treat wastewater and are common where the soil rules out a standard system. We install, repair, and service them so they keep running clean.</p>
+            <a class="svc-link" href="#estimate" data-service="Aerobic Systems" aria-label="Request a quote for Aerobic Systems"><span>Request Quote →</span></a>
+          </article>
+
+          <article class="svc">
+            <span class="svc-icon"><svg class="icon" aria-hidden="true"><use href="#i-pump"/></svg></span>
+            <h3>Pumps &amp; Lift Stations</h3>
+            <p>When your tank or drain field sits uphill from the house, a pump moves wastewater where it needs to go. We replace failed pumps and install lift stations for homes and businesses.</p>
+            <a class="svc-link" href="#estimate" data-service="Pumps &amp; Lift Stations" aria-label="Request a quote for Pumps and Lift Stations"><span>Request Quote →</span></a>
+          </article>
+
+          <article class="svc">
+            <span class="svc-icon"><svg class="icon" aria-hidden="true"><use href="#i-lid"/></svg></span>
+            <h3>Risers &amp; Lids</h3>
+            <p>Risers bring your tank access up to ground level so nobody has to dig to reach it. We fit secure lids that keep kids, pets, and mowers out.</p>
+            <a class="svc-link" href="#estimate" data-service="Risers &amp; Lids" aria-label="Request a quote for Risers and Lids"><span>Request Quote →</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section" id="how-it-works" aria-labelledby="how-title">
+      <div class="container">
+        <div class="sec-head">
+          <h2 id="how-title">How it works</h2>
+          <p>Three steps from the first call to a working system.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step-node" aria-hidden="true">1</span>
+            <div>
+              <h3><span class="sr-only" style="position:absolute;left:-9999px">Step 1: </span>Call or Request a Quote</h3>
+              <p>Call us or send the form. Tell us what you're seeing and where the property is, and we'll set up a visit.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-node" aria-hidden="true">2</span>
+            <div>
+              <h3><span class="sr-only" style="position:absolute;left:-9999px">Step 2: </span>On-Site Inspection &amp; Upfront Price</h3>
+              <p>We look at the tank, lines, and drain field, explain what we find in plain English, and quote the work before we start.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-node" aria-hidden="true">3</span>
+            <div>
+              <h3><span class="sr-only" style="position:absolute;left:-9999px">Step 3: </span>Fast, Clean Repair or Install</h3>
+              <p>Our crew does the work, backfills, and leaves your yard in good shape. You'll know the system is working before we go.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Mid-page CTA -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-band-inner">
+        <div>
+          <h2 id="cta-title">Backed-up drains or a failing system? Call us today.</h2>
+          <p>Talk to a local crew that can inspect your system and give you an upfront price.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn--white btn--lg" href="tel:+15550100123"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call (555) 010-0123</a>
+          <a class="btn btn--ghost-white btn--lg" href="#estimate">Get a Free Estimate</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why trust us -->
+    <section class="section section--band" id="why-us" aria-labelledby="why-title">
+      <div class="container why-grid">
+        <div class="why-copy">
+          <h2 id="why-title">Why Homeowners Trust CS Septic &amp; Services</h2>
+          <div class="why-list">
+            <div class="why-item">
+              <svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>
+              <h3>Licensed &amp; Insured</h3>
+              <p>Fully licensed and insured, so your property is protected while we work.</p>
+            </div>
+            <div class="why-item">
+              <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+              <h3>Local South Carolina Crew</h3>
+              <p>The crew that shows up lives and works here. We know the soil, the water table, and the neighborhoods.</p>
+            </div>
+            <div class="why-item">
+              <svg class="icon" aria-hidden="true"><use href="#i-bolt"/></svg>
+              <h3>Fast Response</h3>
+              <p>Call and talk to someone who can schedule a visit quickly. A failing system doesn't wait, and neither do we.</p>
+            </div>
+            <div class="why-item">
+              <svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg>
+              <h3>Upfront Pricing</h3>
+              <p>You get the price after the inspection and before any work begins, with no surprise add-ons.</p>
+            </div>
+          </div>
+        </div>
+
+        <figure class="photo why-photo">
+          <svg class="photo-art" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#art-fallback"/></svg>
+          <img data-photo loading="lazy" decoding="async"
+               src="https://images.unsplash.com/photo-1768053823555-b75cd4ead6c4?auto=format&amp;fit=crop&amp;w=1100&amp;q=75"
+               srcset="https://images.unsplash.com/photo-1768053823555-b75cd4ead6c4?auto=format&amp;fit=crop&amp;w=640&amp;q=75 640w,
+                       https://images.unsplash.com/photo-1768053823555-b75cd4ead6c4?auto=format&amp;fit=crop&amp;w=1100&amp;q=75 1100w"
+               sizes="(min-width: 1024px) 480px, 100vw"
+               alt="Excavator bucket dumping soil against a blue sky"
+               width="1100" height="825"
+               onerror="this.style.display='none'">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <!-- PLACEHOLDER REVIEWS: replace these three cards with real Google reviews (and confirm the 5.0 / 120+ figures) before launch. -->
+        <div class="reviews-top">
+          <div class="sec-head">
+            <h2 id="reviews-title">What South Carolina homeowners say</h2>
+          </div>
+          <div class="rating-sum">
+            <svg class="g-logo" aria-hidden="true"><use href="#g-logo"/></svg>
+            <div>
+              <strong>5.0 <span class="stars" aria-hidden="true" style="vertical-align:-2px;margin-left:4px"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span></strong>
+              <small>120+ Google reviews · <a href="#">Read them on Google</a></small>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-grid">
+          <article class="review">
+            <div class="stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></div>
+            <blockquote>“Our tank was backing up the week before a family cookout. They came out, found a broken pipe, gave us the price on the spot, and had it fixed by the next afternoon. Clean work and no mess left in the yard.”</blockquote>
+            <footer>
+              <span class="avatar" aria-hidden="true">T</span>
+              <div><cite>Tanya W.</cite><span class="where">Columbia, SC</span></div>
+              <svg class="g-logo" aria-label="Google review"><use href="#g-logo"/></svg>
+            </footer>
+          </article>
+
+          <article class="review">
+            <div class="stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></div>
+            <blockquote>“They replaced our failing drain field and added risers so we can finally find the tank lid. Everything was explained before they started, and the final bill matched the quote.”</blockquote>
+            <footer>
+              <span class="avatar" aria-hidden="true">M</span>
+              <div><cite>Mike R.</cite><span class="where">Lexington, SC</span></div>
+              <svg class="g-logo" aria-label="Google review"><use href="#g-logo"/></svg>
+            </footer>
+          </article>
+
+          <article class="review">
+            <div class="stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg><svg aria-hidden="true"><use href="#i-star"/></svg></div>
+            <blockquote>“We needed a new septic system for our shop. The crew was on time, respectful of our property, and finished sooner than we expected. Easy to deal with from the first call.”</blockquote>
+            <footer>
+              <span class="avatar" aria-hidden="true">D</span>
+              <div><cite>Derrick H.</cite><span class="where">Greenville, SC</span></div>
+              <svg class="g-logo" aria-label="Google review"><use href="#g-logo"/></svg>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--band" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <div class="faq-aside">
+          <div class="sec-head">
+            <h2 id="faq-title">Septic questions, answered</h2>
+            <p>Straight answers to what homeowners ask us most.</p>
+          </div>
+          <p class="aside-call">Still have a question? Call us.<br><a href="tel:+15550100123">(555) 010-0123</a></p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item is-open">
+            <h3 class="faq-q"><button class="faq-trigger" type="button" id="faq-t1" aria-expanded="true" aria-controls="faq-p1">How do I know if my septic system is failing?<span class="faq-mark" aria-hidden="true"></span></button></h3>
+            <div class="faq-panel" id="faq-p1" role="region" aria-labelledby="faq-t1"><div><p>Common signs are slow drains, gurgling pipes, sewage odors, and backups in your lowest drains or toilets. Outside, look for soggy ground or unusually bright green grass over the tank or drain field. If you see any of these, call us before it gets worse.</p></div></div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q"><button class="faq-trigger" type="button" id="faq-t2" aria-expanded="false" aria-controls="faq-p2">How often should my septic tank be pumped?<span class="faq-mark" aria-hidden="true"></span></button></h3>
+            <div class="faq-panel" id="faq-p2" role="region" aria-labelledby="faq-t2"><div><p>Most household tanks need pumping every three to five years. The right schedule depends on tank size, how many people live in the home, and how much water you use. We can look at your system and tell you what makes sense.</p></div></div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q"><button class="faq-trigger" type="button" id="faq-t3" aria-expanded="false" aria-controls="faq-p3">What should I do if my septic system backs up?<span class="faq-mark" aria-hidden="true"></span></button></h3>
+            <div class="faq-panel" id="faq-p3" role="region" aria-labelledby="faq-t3"><div><p>Stop using water right away. That means no laundry, dishwasher, or long showers. Keep children and pets away from any wet or smelly areas, don't open the tank yourself, and give us a call so we can inspect the system.</p></div></div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q"><button class="faq-trigger" type="button" id="faq-t4" aria-expanded="false" aria-controls="faq-p4">How much does a septic repair or new system cost?<span class="faq-mark" aria-hidden="true"></span></button></h3>
+            <div class="faq-panel" id="faq-p4" role="region" aria-labelledby="faq-t4"><div><p>It depends on your soil, the type and size of the system, and what's wrong with the existing one. That's why we inspect first. You get a free estimate and an upfront price before any work begins.</p></div></div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-q"><button class="faq-trigger" type="button" id="faq-t5" aria-expanded="false" aria-controls="faq-p5">What's the difference between a conventional and an aerobic system?<span class="faq-mark" aria-hidden="true"></span></button></h3>
+            <div class="faq-panel" id="faq-p5" role="region" aria-labelledby="faq-t5"><div><p>A conventional system relies on the soil to treat wastewater. An aerobic system adds oxygen to treat it first, which helps on small lots or where the soil drains poorly. Aerobic systems need regular service. After inspecting your property, we'll tell you which one fits.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Estimate -->
+    <section class="section" id="estimate" aria-labelledby="estimate-title">
+      <div class="container estimate-grid">
+        <div class="estimate-copy">
+          <h2 id="estimate-title">Get a Free Estimate</h2>
+          <p class="lead">Tell us what's going on and we'll call to set up a visit. You get an upfront price after we inspect your system.</p>
+
+          <div class="estimate-call">
+            <span>Need help right now? Call us.</span>
+            <a href="tel:+15550100123"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>(555) 010-0123</a>
+          </div>
+
+          <ul class="estimate-points">
+            <li><span class="tick"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Homes and businesses across South Carolina</li>
+            <li><span class="tick"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Free estimate, no pressure</li>
+            <li><span class="tick"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Upfront price before any work starts</li>
+          </ul>
+        </div>
+
+        <div class="form-panel">
+          <!-- Demo only: this form does not send anywhere. Wire the submit handler in the script below to your form endpoint. -->
+          <form id="estimate-form" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="f-name">Name</label>
+                <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-error">
+                <p class="field-error" id="f-name-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone</label>
+                <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="f-phone-error">
+                <p class="field-error" id="f-phone-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="f-city">City or ZIP</label>
+                <input id="f-city" name="city" type="text" autocomplete="off" placeholder="e.g. Lexington, SC" required aria-describedby="f-city-error">
+                <p class="field-error" id="f-city-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="f-service">Service</label>
+                <select id="f-service" name="service" required aria-describedby="f-service-error">
+                  <option value="" selected disabled>Select a service</option>
+                  <option>Septic Repair</option>
+                  <option>New Septic Systems</option>
+                  <option>Drain Fields</option>
+                  <option>Aerobic Systems</option>
+                  <option>Pumps &amp; Lift Stations</option>
+                  <option>Risers &amp; Lids</option>
+                </select>
+                <p class="field-error" id="f-service-error" aria-live="polite"></p>
+              </div>
+              <div class="field full">
+                <label for="f-notes">Notes <span class="opt">(optional)</span></label>
+                <textarea id="f-notes" name="notes" rows="4" placeholder="What are you seeing? Slow drains, a backup, wet spots in the yard?"></textarea>
+              </div>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn--primary btn--lg btn--block" type="submit">Send My Estimate Request</button>
+              <p class="form-note">Prefer to talk? Call <a href="tel:+15550100123">(555) 010-0123</a>.</p>
+            </div>
+          </form>
+
+          <div class="form-success" id="form-success" role="status" tabindex="-1" hidden>
+            <div class="success-mark"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></div>
+            <h3 id="success-title">Request received, <span data-out="name"></span>.</h3>
+            <p>We'll call you to set up a visit and talk through next steps.</p>
+            <dl class="summary">
+              <dt>Service</dt><dd data-out="service"></dd>
+              <dt>Location</dt><dd data-out="city"></dd>
+              <dt>Phone</dt><dd data-out="phone"></dd>
+            </dl>
+            <p class="call-line">If it can't wait, call <a href="tel:+15550100123">(555) 010-0123</a>.</p>
+            <button class="btn btn--outline" type="button" id="form-reset">Send another request</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="./assets/logo-white.png" alt="CS Septic &amp; Services" width="180" height="110">
+          <p>Septic repair and new septic system installation for homes and businesses across South Carolina.</p>
+        </div>
+
+        <div>
+          <h3>Services</h3>
+          <ul>
+            <li><a href="#services">Septic Repair</a></li>
+            <li><a href="#services">New Septic Systems</a></li>
+            <li><a href="#services">Drain Fields</a></li>
+            <li><a href="#services">Aerobic Systems</a></li>
+            <li><a href="#services">Pumps &amp; Lift Stations</a></li>
+            <li><a href="#services">Risers &amp; Lids</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Company</h3>
+          <ul>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#why-us">Why Us</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#estimate">Get a Free Estimate</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h3>Call us</h3>
+          <a class="footer-phone" href="tel:+15550100123"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>(555) 010-0123</a>
+          <p>Serving residential and commercial customers across South Carolina.</p>
+          <a class="btn btn--primary" href="#estimate">Get a Free Estimate</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> CS Septic &amp; Services. Licensed &amp; Insured.</span>
+        <span><a href="#">Privacy Policy</a> · Serving South Carolina</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile action bar -->
+  <div class="mobile-bar" id="mobile-bar">
+    <a class="btn btn--primary" href="tel:+15550100123"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>Call (555) 010-0123</a>
+    <a class="btn btn--outline" href="#estimate">Free Estimate</a>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* Footer year */
+      var yr = document.getElementById('year');
+      if (yr) yr.textContent = new Date().getFullYear();
+
+      /* Photo safety net: hide any image that already failed before its onerror was attached */
+      document.querySelectorAll('img[data-photo]').forEach(function (img) {
+        if (img.complete && img.naturalWidth === 0) img.style.display = 'none';
+      });
+
+      /* Mobile menu */
+      var menuBtn = document.querySelector('.menu-btn');
+      var menu = document.getElementById('mobile-menu');
+      function setMenu(open) {
+        menuBtn.setAttribute('aria-expanded', String(open));
+        menu.hidden = !open;
+      }
+      menuBtn.addEventListener('click', function () {
+        setMenu(menuBtn.getAttribute('aria-expanded') !== 'true');
+      });
+      menu.addEventListener('click', function (e) {
+        if (e.target.closest('a')) setMenu(false);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && menuBtn.getAttribute('aria-expanded') === 'true') {
+          setMenu(false);
+          menuBtn.focus();
+        }
+      });
+      var desktopMQ = window.matchMedia('(min-width: 1120px)');
+      var onMQ = function (e) { if (e.matches) setMenu(false); };
+      if (desktopMQ.addEventListener) desktopMQ.addEventListener('change', onMQ);
+      else if (desktopMQ.addListener) desktopMQ.addListener(onMQ);
+
+      /* FAQ accordion */
+      document.querySelectorAll('.faq-trigger').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var item = btn.closest('.faq-item');
+          var open = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!open));
+          item.classList.toggle('is-open', !open);
+        });
+      });
+
+      /* Service "Request Quote" links preselect the form dropdown */
+      var form = document.getElementById('estimate-form');
+      var select = document.getElementById('f-service');
+      document.querySelectorAll('[data-service]').forEach(function (a) {
+        a.addEventListener('click', function () {
+          select.value = a.getAttribute('data-service');
+          clearError(select);
+        });
+      });
+
+      /* Estimate form: validation + inline confirmation (no backend) */
+      var success = document.getElementById('form-success');
+      var fields = {
+        name:    { el: document.getElementById('f-name'),    msg: 'Enter your name.' },
+        phone:   { el: document.getElementById('f-phone'),   msg: 'Enter a phone number we can call, including area code.' },
+        city:    { el: document.getElementById('f-city'),    msg: 'Enter your city or ZIP code.' },
+        service: { el: document.getElementById('f-service'), msg: 'Choose the service you need.' }
+      };
+
+      function errorEl(input) { return document.getElementById(input.id + '-error'); }
+      function setError(input, msg) {
+        input.setAttribute('aria-invalid', 'true');
+        errorEl(input).textContent = msg;
+      }
+      function clearError(input) {
+        input.removeAttribute('aria-invalid');
+        errorEl(input).textContent = '';
+      }
+      function isValid(key) {
+        var v = fields[key].el.value.trim();
+        if (!v) return false;
+        if (key === 'phone') return v.replace(/\D/g, '').length >= 10;
+        return true;
+      }
+
+      Object.keys(fields).forEach(function (key) {
+        var el = fields[key].el;
+        el.addEventListener('input', function () { if (el.getAttribute('aria-invalid')) { if (isValid(key)) clearError(el); } });
+        el.addEventListener('change', function () { if (el.getAttribute('aria-invalid') && isValid(key)) clearError(el); });
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var firstBad = null;
+        Object.keys(fields).forEach(function (key) {
+          var f = fields[key];
+          if (isValid(key)) { clearError(f.el); }
+          else { setError(f.el, f.msg); if (!firstBad) firstBad = f.el; }
+        });
+        if (firstBad) { firstBad.focus(); return; }
+
+        // TODO: send the request to your form endpoint here (for example with fetch) before showing the confirmation.
+        var out = {
+          name: fields.name.el.value.trim().split(/\s+/)[0],
+          service: fields.service.el.value,
+          city: fields.city.el.value.trim(),
+          phone: fields.phone.el.value.trim()
+        };
+        success.querySelectorAll('[data-out]').forEach(function (n) {
+          n.textContent = out[n.getAttribute('data-out')];
+        });
+        form.hidden = true;
+        success.hidden = false;
+        success.focus({ preventScroll: true });
+        success.scrollIntoView({ block: 'nearest' });
+      });
+
+      document.getElementById('form-reset').addEventListener('click', function () {
+        form.reset();
+        Object.keys(fields).forEach(function (k) { clearError(fields[k].el); });
+        success.hidden = true;
+        form.hidden = false;
+        fields.name.el.focus();
+      });
+
+      /* Mobile action bar: show once the hero buttons and the form are both out of view */
+      var bar = document.getElementById('mobile-bar');
+      if (bar && 'IntersectionObserver' in window) {
+        var state = { hero: true, estimate: false };
+        var update = function () { bar.classList.toggle('is-visible', !state.hero && !state.estimate); };
+        var watch = function (el, key) {
+          if (!el) return;
+          new IntersectionObserver(function (entries) {
+            state[key] = entries[0].isIntersecting;
+            update();
+          }, { threshold: 0 }).observe(el);
+        };
+        watch(document.getElementById('hero-cta'), 'hero');
+        watch(document.getElementById('estimate'), 'estimate');
+      }
+    })();
+  </script>
+</body>
+</html>
