@@ -376,7 +376,54 @@
     .faq-panel p { padding: 0 48px 24px 0; color: var(--ink-2); max-width: 40em; }
     .js .faq-panel { grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows .25s ease, visibility 0s linear .25s; }
     .js .faq-item.is-open .faq-panel { grid-template-rows: 1fr; visibility: visible; transition: grid-template-rows .25s ease; }
-
+/* ------------------------------------------------------------------
+       Areas we serve
+    ------------------------------------------------------------------ */
+    .areas-band {
+      padding-block: clamp(40px, 5vw, 64px);
+      background: var(--white);
+      border-bottom: 1px solid var(--line);
+    }
+    .areas-inner {
+      display: grid;
+      gap: 24px;
+    }
+    @media (min-width: 1024px) {
+      .areas-inner {
+        grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+        gap: 72px;
+        align-items: center;
+      }
+    }
+    .areas-copy h2 {
+      font-size: clamp(1.5rem, 1.15rem + 1.4vw, 2.125rem);
+    }
+    .areas-copy p {
+      margin-top: 10px;
+      color: var(--ink-2);
+      font-size: 1rem;
+    }
+    .areas-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .areas-list li {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 15px;
+      background: var(--band);
+      border: 1px solid var(--line-2);
+      border-radius: 999px;
+      font: 600 .9375rem/1.2 var(--font-head);
+      color: var(--ink);
+    }
+    .areas-list .icon {
+      width: 16px;
+      height: 16px;
+      color: var(--green);
+    }
     /* ------------------------------------------------------------------
        Estimate
     ------------------------------------------------------------------ */
@@ -869,7 +916,30 @@
         </div>
       </div>
     </section>
+<!-- Areas we serve -->
+    <section class="areas-band" id="areas" aria-labelledby="areas-title">
+      <div class="container areas-inner">
+        <div class="areas-copy">
+          <h2 id="areas-title">Areas we serve in South Carolina</h2>
+          <p>Based in South Carolina and serving homeowners and businesses across the Midlands, Upstate, and Lowcountry. Not sure if you're in range? Give us a call.</p>
+        </div>
 
+        <ul class="areas-list" aria-label="South Carolina cities served">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Columbia</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Lexington</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Irmo</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Chapin</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Greenville</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Spartanburg</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Rock Hill</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Aiken</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Sumter</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Charleston</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Myrtle Beach</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Florence</li>
+        </ul>
+      </div>
+    </section>
     <!-- Estimate -->
     <section class="section" id="estimate" aria-labelledby="estimate-title">
       <div class="container estimate-grid">
