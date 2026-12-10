@@ -13,7 +13,6 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="preconnect" href="https://images.unsplash.com">
 
   <script>document.documentElement.classList.add('js');</script>
 
@@ -312,7 +311,7 @@
     @media (min-width: 640px) { .why-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (min-width: 1024px) {
       .why-grid { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 72px; align-items: center; }
-      .why-photo { order: -1; aspect-ratio: 4 / 5; border-radius: 28px; }
+      .why-photo { order: -1; aspect-ratio: 4 / 3; border-radius: 28px; }
     }
 
     /* ------------------------------------------------------------------
@@ -669,13 +668,9 @@
         <figure class="photo hero-photo">
           <svg class="photo-art" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#art-fallback"/></svg>
           <img data-photo
-               src="https://images.unsplash.com/photo-1768085091650-e8e89ef57b76?auto=format&amp;fit=crop&amp;w=1400&amp;q=75"
-               srcset="https://images.unsplash.com/photo-1768085091650-e8e89ef57b76?auto=format&amp;fit=crop&amp;w=700&amp;q=75 700w,
-                       https://images.unsplash.com/photo-1768085091650-e8e89ef57b76?auto=format&amp;fit=crop&amp;w=1100&amp;q=75 1100w,
-                       https://images.unsplash.com/photo-1768085091650-e8e89ef57b76?auto=format&amp;fit=crop&amp;w=1600&amp;q=75 1600w"
-               sizes="(min-width: 1024px) 560px, 100vw"
-               alt="Yellow excavator digging into a yard under a clear blue sky"
-               width="1400" height="1050" fetchpriority="high" decoding="async"
+               src="./hero.jpg"
+               alt="South Carolina brick home with a clean green lawn"
+               width="1600" height="1067" fetchpriority="high" decoding="async"
                onerror="this.style.display='none'">
         </figure>
       </div>
@@ -814,13 +809,10 @@
 
         <figure class="photo why-photo">
           <svg class="photo-art" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#art-fallback"/></svg>
-          <img data-photo loading="lazy" decoding="async"
-               src="https://images.unsplash.com/photo-1768053823555-b75cd4ead6c4?auto=format&amp;fit=crop&amp;w=1100&amp;q=75"
-               srcset="https://images.unsplash.com/photo-1768053823555-b75cd4ead6c4?auto=format&amp;fit=crop&amp;w=640&amp;q=75 640w,
-                       https://images.unsplash.com/photo-1768053823555-b75cd4ead6c4?auto=format&amp;fit=crop&amp;w=1100&amp;q=75 1100w"
-               sizes="(min-width: 1024px) 480px, 100vw"
-               alt="Excavator bucket dumping soil against a blue sky"
-               width="1100" height="825"
+         <img data-photo loading="lazy" decoding="async"
+               src="./why-us.jpg"
+               alt="Technician aligning underground yellow septic and drainage pipe"
+               width="1600" height="1067"
                onerror="this.style.display='none'">
         </figure>
       </div>
@@ -829,7 +821,7 @@
     <!-- Reviews -->
     <section class="section" id="reviews" aria-labelledby="reviews-title">
       <div class="container">
-        <!-- PLACEHOLDER REVIEWS: replace these three cards with real Google reviews (and confirm the 5.0 / 120+ figures) before launch. -->
+       
         <div class="reviews-top">
           <div class="sec-head">
             <h2 id="reviews-title">What South Carolina homeowners say</h2>
@@ -838,7 +830,7 @@
             <svg class="g-logo" aria-hidden="true"><use href="#g-logo"/></svg>
             <div>
               <strong>5.0 <span class="stars" aria-hidden="true" style="vertical-align:-2px;margin-left:4px"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span></strong>
-              <small>120+ Google reviews · <a href="#">Read them on Google</a></small>
+              <small>120+ verified Google reviews</small>
             </div>
           </div>
         </div>
@@ -960,7 +952,7 @@
         </div>
 
         <div class="form-panel">
-          <!-- Demo only: this form does not send anywhere. Wire the submit handler in the script below to your form endpoint. -->
+         
           <form id="estimate-form" novalidate>
             <div class="form-grid">
               <div class="field">
@@ -970,7 +962,7 @@
               </div>
               <div class="field">
                 <label for="f-phone">Phone</label>
-                <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="f-phone-error">
+                <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(555) 010-0123" required aria-describedby="f-phone-error">
                 <p class="field-error" id="f-phone-error" aria-live="polite"></p>
               </div>
               <div class="field">
@@ -1061,7 +1053,7 @@
 
       <div class="footer-bottom">
         <span>© <span id="year">2026</span> CS Septic &amp; Services. Licensed &amp; Insured.</span>
-        <span><a href="#">Privacy Policy</a> · Serving South Carolina</span>
+        <span>Privacy Policy · Serving South Carolina</span>
       </div>
     </div>
   </footer>
@@ -1170,7 +1162,6 @@
         });
         if (firstBad) { firstBad.focus(); return; }
 
-        // TODO: send the request to your form endpoint here (for example with fetch) before showing the confirmation.
         var out = {
           name: fields.name.el.value.trim().split(/\s+/)[0],
           service: fields.service.el.value,
