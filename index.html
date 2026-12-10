@@ -139,7 +139,7 @@
     }
     .header-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; height: var(--header-h); }
     .brand { display: block; flex: none; line-height: 0; }
-    .brand img { height: 52px; width: auto; }
+    .brand img { height: 52px; width: auto; mix-blend-mode: multiply; }
     @media (min-width: 768px) { .brand img { height: 58px; } }
 
     .main-nav { display: none; }
@@ -486,7 +486,7 @@
     .footer-grid { display: grid; gap: 40px; }
     @media (min-width: 640px) { .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (min-width: 1024px) { .footer-grid { grid-template-columns: 1.5fr 1fr 1fr 1.3fr; gap: 48px; } }
-    .footer-brand img { height: 110px; width: auto; }
+    .footer-brand img { height: 110px; width: auto; mix-blend-mode: screen; }
     .footer-brand p { margin-top: 18px; max-width: 24em; color: #CBD5E1; }
     .site-footer h3 { color: #fff; font-size: 1rem; margin-bottom: 14px; letter-spacing: 0; }
     .site-footer ul { display: grid; gap: 4px; }
@@ -811,7 +811,7 @@
           <svg class="photo-art" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#art-fallback"/></svg>
          <img data-photo loading="lazy" decoding="async"
                src="./why-us.jpg"
-               alt="Technician aligning underground yellow septic and drainage pipe"
+               alt="Underground septic drainage pipe bedded in gravel inside a trench"
                width="1600" height="1067"
                onerror="this.style.display='none'">
         </figure>
